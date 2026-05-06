@@ -1,0 +1,102 @@
+/* --- TEMA GREEN LIGHT UNTUK WEBSITE KLINIK --- */
+
+/* Warna Dasar - Kita gunakan warna hijau dari tema lama */
+:root {
+    --hijau-utama: #1e7e34; /* Hijau utama untuk aksen */
+    --hijau-gelap: #155724; /* Hover state */
+    --hijau-terang: #d4edda; /* Background untuk card header, badge, dll */
+    --hijau-paling-terang: #f0fff4; /* Background sangat tipis */
+}
+
+/* Body & Background Umum - Struktur dari tema light */
+body {
+    background-color: #f8f9fa; /* Background abu-abu sangat muda */
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Navbar - Struktur dari tema light */
+.navbar-light {
+    background-color: #ffffff !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.navbar-light .navbar-brand {
+    color: #343a40;
+    font-weight: bold;
+}
+.navbar-light .navbar-nav .nav-link {
+    color: rgba(0, 0, 0, 0.7);
+}
+.navbar-light .navbar-nav .nav-link:hover {
+    color: var(--hijau-utama); /* Aksen hijau saat hover */
+}
+
+/* Tombol (Buttons) - Gunakan warna hijau */
+.btn-primary {
+    background-color: var(--hijau-utama);
+    border-color: var(--hijau-utama);
+    color: #fff;
+}
+.btn-primary:hover, .btn-primary:focus {
+    background-color: var(--hijau-gelap);
+    border-color: var(--hijau-gelap);
+    color: #fff;
+}
+
+/* Card - Struktur dari tema light */
+.card {
+    border-color: #dee2e6;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+}
+.card-header {
+    background-color: var(--hijau-terang); /* Aksen hijau muda */
+    border-bottom-color: #c3e6cb;
+    color: var(--hijau-gelap);
+    font-weight: bold;
+}
+
+/* Tabel - Struktur dari tema light */
+.table {
+    --bs-table-striped-bg: #fdfdfe;
+}
+.table thead th {
+    background-color: var(--hijau-terang); /* Aksen hijau muda */
+    border-color: #c3e6cb;
+    color: var(--hijau-gelap);
+}
+
+/* Badge (Label Status) */
+.badge {
+    font-weight: normal;
+}
+.badge.bg-success {
+    background-color: var(--hijau-utama) !important;
+}
+.badge.bg-warning {
+    background-color: #ffc107 !important;
+    color: #212529;
+}
+
+/* Form (Input) - Gunakan aksen hijau */
+.form-control:focus {
+    border-color: var(--hijau-utama);
+    box-shadow: 0 0 0 0.2rem rgba(30, 126, 52, 0.25);
+}
+.form-select:focus {
+    border-color: var(--hijau-utama);
+    box-shadow: 0 0 0 0.2rem rgba(30, 126, 52, 0.25);
+}
+
+/* Link - Gunakan warna hijau */
+a {
+    color: var(--hijau-utama);
+}
+a:hover {
+    color: var(--hijau-gelap);
+}
+
+/* Alert Pesan Sukses - Gunakan aksen hijau */
+.alert-success {
+    background-color: var(--hijau-terang);
+    border-color: #c3e6cb;
+    color: var(--hijau-gelap);
+}
